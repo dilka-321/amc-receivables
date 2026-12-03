@@ -1,4 +1,4 @@
-:HL["/amc-receivables/collections/_next/static/chunks/32xatz5m070ac.css","style"]
+:HL["/amc-receivables/collections/_next/static/chunks/40pnlx3en0m-2.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"GZD9V7WqqW0dtPYiCLCfY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5QUTDf9KV_duISu9Nj8rw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
